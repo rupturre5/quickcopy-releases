@@ -1,4 +1,5 @@
 QuickCopy
+Copyright 2026 Alexandru Gabriel Vasile
 Licensed under the Apache License, Version 2.0 (see LICENSE).
 
 The compiled programs contain the following third-party Rust crates:
