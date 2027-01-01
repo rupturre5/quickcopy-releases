@@ -7,16 +7,16 @@ and the right-click menu in Explorer. It also copies from phones and cameras on 
 
 This repository holds only the program files of the latest version; the source code is not public.
 
-## Download QuickCopy 1.3.0
+## Download QuickCopy 1.3.1
 
 Click a file name to download it.
 
 | File | For | Size | SHA-256 |
 |---|---|---|---|
-| [QuickCopy-Setup-1.3.0.exe](https://github.com/rupturre5/quickcopy-releases/raw/main/QuickCopy-Setup-1.3.0.exe) | Windows 10 / 11: install, update or uninstall | 4.9 MB | `695e27c5364c3e38c291c9102431f8dc490f7491c032a26e7e3284675140c9e2` |
-| [QuickCopy-1.3.0-portable.zip](https://github.com/rupturre5/quickcopy-releases/raw/main/QuickCopy-1.3.0-portable.zip) | Windows: run without installing | 1.9 MB | `34f5e62657dcadbd0a60a7637190ec3b7144ab8c769802701dea158c24af30d7` |
-| [QuickCopy-Help-en.pdf](https://github.com/rupturre5/quickcopy-releases/raw/main/QuickCopy-Help-en.pdf) | User guide, English | 0.3 MB | `38833ce43f7f6828a60d3087a6d85c617315054e5e2bc5575768d132633f1c20` |
-| [QuickCopy-Help-ro.pdf](https://github.com/rupturre5/quickcopy-releases/raw/main/QuickCopy-Help-ro.pdf) | User guide, Romanian | 0.3 MB | `56078a686f5dfb7174dcfd73eb3abe2c5d5125d68e3e23e1022e3a0cf2ab74e5` |
+| [QuickCopy-Setup-1.3.1.exe](https://github.com/rupturre5/quickcopy-releases/raw/main/QuickCopy-Setup-1.3.1.exe) | Windows 10 / 11: install, update or uninstall | 4.9 MB | `715ba7936c8c5f8f943036b3207fd722148d89932c3469b04036af5e7ea32f06` |
+| [QuickCopy-1.3.1-portable.zip](https://github.com/rupturre5/quickcopy-releases/raw/main/QuickCopy-1.3.1-portable.zip) | Windows: run without installing | 1.9 MB | `51b1745c206d2f3a99f79210d7214db79421cb8820ebe3115528308aee7c1fb2` |
+| [QuickCopy-Help-en.pdf](https://github.com/rupturre5/quickcopy-releases/raw/main/QuickCopy-Help-en.pdf) | User guide, English | 0.3 MB | `7a0d2eb3b3d547c7f9e3d825a52118b3bb9eb0a1b34f8188ecb72154bb735fc1` |
+| [QuickCopy-Help-ro.pdf](https://github.com/rupturre5/quickcopy-releases/raw/main/QuickCopy-Help-ro.pdf) | User guide, Romanian | 0.3 MB | `79405e997a3a69bc296cfcb2a6fe1e58a493d6fc4bbe0d115dc14ef864f4ca8b` |
 
 Needs 64-bit Windows 10 (version 1703 or later) or Windows 11. The files are not digitally signed, so SmartScreen may
 warn: choose **More info**, then **Run anyway**.
